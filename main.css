@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:Assistant,-apple-system,BlinkMacsystemFont, Segoe UI,Roboto, Helvetica, Arial , sans-serif;
+    box-sizing:border-box ;
+}
+header{
+    display:flex;
+    background-color: blanchedalmond;
+    width:100%;
+    height:80px;
+    justify-content: space-evenly;
+}
+.home{
+    height: 50px;
+    left: 100px;
+    width:60px;
+}
+.logo{
+    margin-left: 5%;
+    margin-top: 1%;
+    
+}
+.action_bar{
+    margin-right: 4%;
+}
+.nav_bar{
+    display: flex;
+    margin-top: 2%;
+    min-width: 500px;
+    justify-content: space-between;
+    
+}
+.nav_bar a{
+    font-size: 14px;
+    letter-spacing: .3px;
+    color: black;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 10px 0;
+}
+.nav_bar a sup{
+    color: rgb(177, 47, 97);
+}
+.nav_bar a:hover{
+    border-bottom: 2px solid palevioletred;
+    
+}
+.search_bar{
+    height:40px;
+    min-width: 400px;
+    width:30%;
+    margin-top: 1%;
+    display: flex;
+    align-items: center;
+}
+.searchbar{
+    background-color: aliceblue;
+    height:40px;
+    margin-top: 4%;
+    color:black;
+    align-items: center;
+    flex-grow:1;
+    font-weight: 400;
+    border-radius: 4px 0 0 4px;
+    border:0;
+    
+}
+.search_icon{
+    background-color: aliceblue;
+    margin-top: 4%;
+    box-sizing: content-box;
+    height:20px;
+    border-radius: 0 4px 4px 0;
+
+    padding:10px;
+    
+}
+.action_bar{
+    display:flex;
+    min-width:200px;
+    justify-content: space-evenly;
+    margin-top: 1.5%;
+}
+.action_cont{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+/* Main section */
+.container{
+    margin:40px 0;
+}
+.banner{
+    width:100%;
+
+}
+.category{
+    color: grey;
+    size: 50;
+    margin-left: 80px;
+    font-weight: 400;
+}
+.sale{
+    width:100%;
+    display: flex;
+}
+.category1{
+    margin: 20px 40px 20px 20px;
+    color: grey;
+    
+}
+
+/* footer */
+.footer_cont{
+    padding:30px 0px 40px 0px;
+    background-color: rgb(168, 168, 168);
+    display:flex;
+    justify-content: space-evenly;
+}
+.footer_col{
+    display: flex;
+    flex-direction: column;
+}
+.footer_col a{
+    font-size: 15px;
+    padding-bottom:5px;
+    text-decoration: none;
+    color: rgb(59, 57, 57);
+
+}
+.footer_col h3{
+    color:rgb(38, 37, 37);
+    font-size:14px;
+    margin-bottom:25px;
+}
+/*https://developer.mozilla.org/en-US/ = official website for documentatio*/
